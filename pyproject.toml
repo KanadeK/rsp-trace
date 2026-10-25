@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsp-trace"
+version = "0.1.0"
+description = "Trace GCC response-file arguments to source locations and include chains"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "KanadeK"}]
+dependencies = []
+
+[project.scripts]
+rsp-trace = "rsp_trace.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/KanadeK/rsp-trace"
+Issues = "https://github.com/KanadeK/rsp-trace/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

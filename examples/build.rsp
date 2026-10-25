@@ -1,0 +1,5 @@
+-O2
+@common.rsp
+"source file.c"
+-o "output file.o"
+@common.rsp
