@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Trace GCC response-file arguments to source locations and include chains"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 authors = [{name = "KanadeK"}]
 dependencies = []
 

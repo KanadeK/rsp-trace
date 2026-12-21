@@ -119,7 +119,7 @@ and [GCC 15.2.0 implementation](https://github.com/gcc-mirror/gcc/blob/releases/
 [mvdan/responsefile](https://github.com/mvdan/responsefile) provides a Go parsing/writing
 library. This project provides a focused inspection CLI and provenance ledger. Its
 Python implementation is original; no GCC or competitor source is copied or vendored.
-The project uses the [MIT license](LICENSE).
+The project uses the [MITNC-1.0](LICENSE).
 
 ```text
 python -m pip uninstall rsp-trace
